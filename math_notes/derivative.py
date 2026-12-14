@@ -2,7 +2,7 @@ def f(x: float) -> float:
     return x ** 2
 
 
-def numeric_derivative(func, x:float, h:float) -> float:
+def numeric_derivative(func, x: float, h: float) -> float:
     return (func(x + h) - func(x)) / h
 
 
